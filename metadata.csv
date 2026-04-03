@@ -1,0 +1,17 @@
+columns1,columns2,columns3
+event_name,session_id,transaction_id
+event_timestamp,user_pseudo_id,session_id
+session_id,date,user_pseudo_id
+user_pseudo_id,channel_grouping,date
+page_location,source,items
+page_title,medium,item_count
+device_category,device_category,subtotal
+browser,browser,tax
+os,os,shipping
+country,country,revenue
+city,city,currency
+traffic_source,landing_page,payment_method
+ga_session_number,session_duration_s,country
+item_name,pageviews,device_category
+item_id,bounce,channel_grouping
+item_category,engaged_session,vertical

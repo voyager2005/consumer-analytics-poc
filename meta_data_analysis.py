@@ -1,8 +1,9 @@
 import pandas as pd 
+import csv
 
-data_path1 = r"C:\Users\Akshat - Personal\Visual Studio Code\ConsumerAnalytics\ga4_events.csv"
-data_path2 = r"C:\Users\Akshat - Personal\Visual Studio Code\ConsumerAnalytics\ga4_sessions.csv"
-data_path3 = r"C:\Users\Akshat - Personal\Visual Studio Code\ConsumerAnalytics\ga4_transactions.csv"
+data_path1 = r"consumer-analytics-poc\ga4_events.csv"
+data_path2 = r"consumer-analytics-poc\ga4_sessions.csv"
+data_path3 = r"consumer-analytics-poc\ga4_transactions.csv"
 df1 = pd.read_csv(data_path1)
 df2 = pd.read_csv(data_path2)
 df3 = pd.read_csv(data_path3)
@@ -21,3 +22,10 @@ for key in metadata:
     print(key)
     print(f"\n, {metadata[key]}")
     print(f'\n')
+
+# exporting this dictionary into csv
+metadata_path = r"consumer-analytics-poc\metadata.csv"
+with open(metadata_path, 'w', newline='') as f: 
+    writer = csv.writer(f)
+    writer.writerow(metadata.keys())
+    writer.writerows(zip(*metadata.values()))
