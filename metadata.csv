@@ -15,3 +15,5 @@ ga_session_number,session_duration_s,country
 item_name,pageviews,device_category
 item_id,bounce,channel_grouping
 item_category,engaged_session,vertical
+price,conversion,
+quantity,ga_session_number,

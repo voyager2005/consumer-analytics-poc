@@ -1,5 +1,6 @@
 import pandas as pd 
 import csv
+from itertools  import zip_longest
 
 data_path1 = r"consumer-analytics-poc\ga4_events.csv"
 data_path2 = r"consumer-analytics-poc\ga4_sessions.csv"
@@ -28,4 +29,9 @@ metadata_path = r"consumer-analytics-poc\metadata.csv"
 with open(metadata_path, 'w', newline='') as f: 
     writer = csv.writer(f)
     writer.writerow(metadata.keys())
-    writer.writerows(zip(*metadata.values()))
+    writer.writerows(zip_longest(*metadata.values(), fillvalue=''))
+
+# printing the length of each dataset
+print(len(df1.columns))
+print(len(df2.columns))
+print(len(df3.columns))
