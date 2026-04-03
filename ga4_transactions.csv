@@ -1,0 +1,122 @@
+transaction_id,session_id,user_pseudo_id,date,items,item_count,subtotal,tax,shipping,revenue,currency,payment_method,country,device_category,channel_grouping,vertical
+TXN-VUCAHOGF,6s5ipruixbh3,50i6gbxqj7dp,2026-03-20 23:07:59,Chinos | Classic White Tee | Classic White Tee,3,15218.77,2739.38,0.0,17958.15,INR,UPI,Singapore,desktop,direct,Fashion
+TXN-PDHKUZUX,rfqcd0y4q9yg,b6884rojvvf0,2026-03-29 19:35:18,Sneakers,1,5028.16,905.07,0.0,5933.23,INR,Wallet,India,desktop,paid_search,Fashion
+TXN-A4XPZWYH,37gbkk3ilvs5,tk0td0dof83g,2026-03-07 16:34:46,Chinos | Classic White Tee | Floral Dress | Sneakers,4,7811.83,1406.13,0.0,9217.96,INR,UPI,United States,mobile,organic_search,Fashion
+TXN-C21073AE,a204oaxlw5m4,7mzakgmih6mv,2026-03-19 02:16:41,Floral Dress,1,4231.56,761.68,0.0,4993.24,INR,UPI,India,tablet,email,Fashion
+TXN-Y4TS63BK,v983jc019e6x,2lwhedhthruu,2026-03-24 06:30:39,Formal Shirt,1,7743.03,1393.75,0.0,9136.78,INR,UPI,India,mobile,organic_search,Fashion
+TXN-KFV54TH3,r27yd6fonm4y,4k7bpgyvyv2g,2026-03-06 06:40:10,Chinos | Leather Jacket | Leather Jacket,3,11457.91,2062.42,0.0,13520.33,INR,UPI,United States,desktop,social,Fashion
+TXN-A7K5DVXQ,qrw1ixh7zci8,aorexft0sazw,2026-03-15 10:10:07,Sneakers | Floral Dress,2,3419.0,615.42,0.0,4034.42,INR,Debit Card,India,mobile,direct,Fashion
+TXN-P6RD76F8,kjjpmeda8n4z,rf04f69ac9t6,2026-03-10 07:42:03,Formal Shirt | Maxi Skirt | Chinos | Leather Jacket,4,9205.27,1656.95,0.0,10862.22,INR,Netbanking,Canada,desktop,paid_search,Fashion
+TXN-MRECDHZV,cpdbaxntmlsi,pkisb8363dht,2026-03-26 03:15:11,Leather Jacket | Chinos | Chinos | Maxi Skirt,4,14275.17,2569.53,0.0,16844.7,INR,Debit Card,India,tablet,paid_search,Fashion
+TXN-DEXIFH93,cxwi2thbn2x3,lvzfaa2i477p,2026-03-18 16:11:58,Leather Jacket,1,6954.33,1251.78,0.0,8206.11,INR,Credit Card,India,desktop,paid_search,Fashion
+TXN-5JDO357N,h435uk6kje4i,d4zyefg5odhd,2026-03-22 02:41:45,Chinos | Maxi Skirt,2,11103.54,1998.64,0.0,13102.18,INR,Debit Card,Australia,desktop,paid_search,Fashion
+TXN-BAQKNNVY,rzzsblj8izoo,2kugeorl0yb9,2026-03-10 15:43:46,Sneakers,1,4408.76,793.58,0.0,5202.34,INR,UPI,United Kingdom,desktop,organic_search,Fashion
+TXN-Q7YX50VJ,obzwsm0p9iwa,m94w739v5745,2026-03-06 09:02:24,Leather Jacket | Leather Jacket | Floral Dress | Leather Jacket,4,13664.12,2459.54,0.0,16123.66,INR,Debit Card,India,mobile,social,Fashion
+TXN-0BGYXLW7,uh2md7tzg35v,wlo61po9o2m4,2026-03-30 16:01:03,Slim Fit Jeans | Classic White Tee | Slim Fit Jeans,3,6058.96,1090.61,0.0,7149.57,INR,UPI,United States,mobile,organic_search,Fashion
+TXN-BYQKCQT9,sh2ux6jkl9bl,gv4qmp5jhdt6,2026-03-24 12:26:38,Floral Dress | Chinos,2,11064.53,1991.62,0.0,13056.15,INR,UPI,UAE,mobile,email,Fashion
+TXN-6DS4PKBC,3afzpq92vdr8,oh9sdbdw2pcn,2026-03-26 01:13:17,Maxi Skirt | Slim Fit Jeans,2,10687.96,1923.83,0.0,12611.79,INR,Netbanking,India,desktop,email,Fashion
+TXN-LL29NCJU,f5mevzs1zdfb,ordbiqmgpoem,2026-03-08 04:57:10,Leather Jacket | Classic White Tee | Maxi Skirt,3,9234.22,1662.16,0.0,10896.38,INR,UPI,United Kingdom,desktop,direct,Fashion
+TXN-63Z1A2H0,aci167dv41xq,mqw8evrc0erj,2026-03-30 01:20:00,Classic White Tee | Leather Jacket | Classic White Tee,3,6797.04,1223.47,0.0,8020.51,INR,Debit Card,India,mobile,email,Fashion
+TXN-3Z7FLOUT,6pe3xhtlsx2b,rnlqlfwuuiu5,2026-03-09 20:13:51,Floral Dress | Floral Dress | Formal Shirt,3,16481.81,2966.73,0.0,19448.54,INR,Credit Card,Germany,mobile,email,Fashion
+TXN-STQIGR5I,8x1a7w9nrdvp,6zmk6ywgxqe7,2026-03-27 05:27:57,Leather Jacket | Leather Jacket | Sneakers | Chinos,4,12545.98,2258.28,0.0,14804.26,INR,Credit Card,Australia,desktop,organic_search,Fashion
+TXN-QNPMIDYW,2hn4paop60qw,1lqxt229q7iv,2026-03-16 11:04:11,Classic White Tee | Slim Fit Jeans | Formal Shirt | Classic White Tee,4,11054.79,1989.86,0.0,13044.65,INR,UPI,Germany,mobile,social,Fashion
+TXN-J38TPXRS,91v7dcwz66h8,t9pc72eq8ao1,2026-03-02 13:07:50,Leather Jacket | Formal Shirt | Formal Shirt,3,4326.07,778.69,0.0,5104.76,INR,UPI,UAE,desktop,social,Fashion
+TXN-1QF5KO09,ndy8ihi5o6qf,5uzydp0lo2k9,2026-03-07 11:20:56,Floral Dress | Slim Fit Jeans | Slim Fit Jeans | Chinos,4,12853.37,2313.61,0.0,15166.98,INR,UPI,Singapore,mobile,paid_search,Fashion
+TXN-FW1HO6O6,bkcmsiwzhb28,u2gyiaw7foe4,2026-03-24 04:29:27,Classic White Tee | Sneakers,2,10137.15,1824.69,0.0,11961.84,INR,Credit Card,UAE,desktop,referral,Fashion
+TXN-3JIXYU4X,v4gcz39b5n97,d32lx2toowt9,2026-03-11 18:23:05,Classic White Tee | Slim Fit Jeans | Maxi Skirt,3,9166.04,1649.89,0.0,10815.93,INR,Wallet,India,desktop,referral,Fashion
+TXN-GCG2K1R1,uxjzc5ica6rt,g24479qtkcd0,2026-03-07 03:04:59,Floral Dress | Slim Fit Jeans | Leather Jacket | Leather Jacket,4,6308.43,1135.52,0.0,7443.95,INR,UPI,Australia,mobile,organic_search,Fashion
+TXN-2J2S8QN1,17a5fh9i1i1u,yj38xrg2gzr7,2026-03-28 17:07:40,Maxi Skirt,1,3216.93,579.05,0.0,3795.98,INR,Netbanking,India,mobile,affiliate,Fashion
+TXN-MC7JH5ZZ,do57xsulhnel,yrr4ckcekklm,2026-03-25 16:45:26,Classic White Tee | Leather Jacket | Maxi Skirt | Sneakers,4,13685.14,2463.33,0.0,16148.47,INR,UPI,United States,desktop,social,Fashion
+TXN-HWF3SJ8W,izwjr4rd66gs,5u50fh61n7fd,2026-03-22 14:50:48,Sneakers | Formal Shirt | Slim Fit Jeans,3,10681.2,1922.62,0.0,12603.82,INR,Debit Card,India,desktop,email,Fashion
+TXN-SQ9P7Y6S,p2e7h2hnl1mc,r3ldz5jx084d,2026-03-29 18:46:23,Classic White Tee,1,8040.06,1447.21,0.0,9487.27,INR,Credit Card,India,mobile,organic_search,Fashion
+TXN-PYHNB4AZ,mhdmg0dttk7h,e11e9ftaxp0w,2026-03-01 20:19:58,Maxi Skirt | Floral Dress,2,5009.64,901.74,0.0,5911.38,INR,Credit Card,United States,mobile,organic_search,Fashion
+TXN-A7TOTEQA,ymj6mbey5c1q,engwyx9trflq,2026-03-23 17:05:08,Floral Dress | Formal Shirt,2,3259.77,586.76,0.0,3846.53,INR,UPI,India,mobile,organic_search,Fashion
+TXN-3ZIHUNSQ,3f5l5pof1l44,7vg6n968xf6v,2026-03-11 23:26:50,Sneakers,1,2249.05,404.83,0.0,2653.88,INR,UPI,United States,tablet,referral,Fashion
+TXN-SBWOVUFZ,mdlevufgwo1j,6nyycj4q0rr1,2026-03-29 18:30:06,Chinos | Classic White Tee | Chinos,3,4762.73,857.29,0.0,5620.02,INR,UPI,India,desktop,referral,Fashion
+TXN-HDL91TKE,20jmiuyyi4tg,j39qzj9yr33i,2026-03-21 10:50:51,Sneakers,1,5925.51,1066.59,0.0,6992.1,INR,UPI,Canada,desktop,referral,Fashion
+TXN-FMOJMXZZ,tzkpj9do16tj,zrbzirjyz8xu,2026-03-07 17:58:20,Formal Shirt | Formal Shirt,2,6134.02,1104.12,0.0,7238.14,INR,Debit Card,United States,mobile,direct,Fashion
+TXN-DX90SW56,8lvi8u93sti6,jp1ilriou3wb,2026-03-28 00:31:10,Floral Dress,1,7339.74,1321.15,0.0,8660.89,INR,Netbanking,India,mobile,paid_search,Fashion
+TXN-T5F8KRRE,uuge7xotfuw0,lbo9ewo7tcbw,2026-03-20 16:22:32,Formal Shirt,1,3781.86,680.73,0.0,4462.59,INR,Netbanking,Australia,desktop,referral,Fashion
+TXN-EXYHJY2E,t31uvkny96qm,8z1xie39zvye,2026-03-02 17:59:36,Maxi Skirt | Formal Shirt | Sneakers,3,8573.62,1543.25,0.0,10116.87,INR,UPI,India,desktop,organic_search,Fashion
+TXN-SQ24L7HW,fuam8bgd4rhk,tb85vif81j67,2026-03-08 00:56:28,Sneakers | Formal Shirt | Slim Fit Jeans,3,14135.03,2544.31,0.0,16679.34,INR,Credit Card,Singapore,desktop,organic_search,Fashion
+TXN-6MMUVZSO,om6b6imoz8e5,pdtz91x70fql,2026-03-12 04:33:02,Chinos,1,6515.13,1172.72,0.0,7687.85,INR,UPI,India,desktop,paid_search,Fashion
+TXN-I6ZU4LBK,jlkv7kixqylo,lmsp94rwgkg5,2026-03-01 16:50:19,Maxi Skirt,1,855.52,153.99,141.51,1151.02,INR,Debit Card,India,desktop,paid_search,Fashion
+TXN-NUKEINL1,h9w5l3k62uaw,2z0ljch2vffq,2026-03-24 12:34:44,Leather Jacket | Formal Shirt | Classic White Tee | Slim Fit Jeans,4,17258.09,3106.46,0.0,20364.55,INR,UPI,Germany,desktop,organic_search,Fashion
+TXN-AM3B22MC,7grdxbln6kwm,9el8hl88kzru,2026-03-26 07:07:56,Floral Dress | Classic White Tee,2,8678.57,1562.14,0.0,10240.71,INR,Netbanking,United States,desktop,direct,Fashion
+TXN-JMZB0Z25,ob0pp5a8wzah,fqtndy69620z,2026-03-19 16:25:49,Maxi Skirt | Formal Shirt,2,6520.61,1173.71,0.0,7694.32,INR,Wallet,Germany,tablet,paid_search,Fashion
+TXN-VD4JETGF,fvxworp1cxwo,yie8mylacydc,2026-03-07 00:52:09,Chinos | Floral Dress,2,4778.64,860.16,0.0,5638.8,INR,Wallet,India,desktop,email,Fashion
+TXN-9NC7FGFN,h6fs8uvpuiny,quvakswrzqe5,2026-03-09 18:48:59,Formal Shirt,1,4038.21,726.88,0.0,4765.09,INR,UPI,India,mobile,direct,Fashion
+TXN-OGGRPPJE,997jjkg866aw,88qeoz0kz4z7,2026-03-12 14:46:37,Formal Shirt | Maxi Skirt | Floral Dress,3,7903.98,1422.72,0.0,9326.7,INR,Credit Card,United Kingdom,mobile,organic_search,Fashion
+TXN-UG0YGT5A,l2cxccjngs6y,efjrpd5l8f1b,2026-03-23 01:49:51,Slim Fit Jeans | Maxi Skirt,2,10325.85,1858.65,0.0,12184.5,INR,Netbanking,Australia,mobile,direct,Fashion
+TXN-T0DT304S,oqtyvxybegk9,46nz3ha6cbb3,2026-03-07 10:42:20,Sneakers | Leather Jacket,2,7474.53,1345.42,0.0,8819.95,INR,UPI,India,desktop,organic_search,Fashion
+TXN-6RAN5P8W,6a9vv31ym7hf,nnqpnji8fg7s,2026-03-03 07:44:31,Maxi Skirt | Leather Jacket,2,10372.17,1866.99,0.0,12239.16,INR,Debit Card,Germany,tablet,referral,Fashion
+TXN-63IEZTWA,974f28qcs41t,oizu7n9en0ke,2026-03-08 17:00:38,Floral Dress | Chinos | Sneakers | Classic White Tee,4,11961.55,2153.08,0.0,14114.63,INR,Credit Card,United States,desktop,direct,Fashion
+TXN-ZFYEAISR,waihe9j02smp,swbkok3qpwbs,2026-03-26 00:22:21,Leather Jacket | Floral Dress,2,6463.73,1163.47,0.0,7627.2,INR,Debit Card,India,desktop,direct,Fashion
+TXN-39161NPW,xm502lfs936a,fub4rc05zj8t,2026-03-16 14:01:20,Maxi Skirt,1,4394.25,790.96,0.0,5185.21,INR,Credit Card,Australia,desktop,organic_search,Fashion
+TXN-ANCK8L9Y,j2whuo4vh85r,qgv8h0z6wf6b,2026-03-13 23:09:12,Sneakers | Chinos,2,9045.28,1628.15,0.0,10673.43,INR,Credit Card,India,desktop,referral,Fashion
+TXN-C7D94FLZ,xlld7fnqgnvi,cpkjcslqc3c5,2026-03-01 04:41:45,Maxi Skirt | Maxi Skirt,2,10149.2,1826.86,0.0,11976.06,INR,UPI,India,mobile,organic_search,Fashion
+TXN-2EZMP9LV,j21kk06ju3v6,gfppsyazhxdo,2026-03-26 12:51:23,Slim Fit Jeans,1,7171.44,1290.86,0.0,8462.3,INR,Credit Card,India,mobile,organic_search,Fashion
+TXN-CFO5JSVC,c2hmd2a6klqj,yqtuv27uubrj,2026-03-17 00:11:59,Classic White Tee | Maxi Skirt,2,6077.46,1093.94,0.0,7171.4,INR,Credit Card,India,tablet,social,Fashion
+TXN-1KL8PX8Y,x7x7j8k2hist,r518ml948u3l,2026-03-12 13:21:02,Formal Shirt | Chinos,2,3911.95,704.15,0.0,4616.1,INR,UPI,Germany,desktop,direct,Fashion
+TXN-6CTY5GZ7,5vfg8s46iyop,zg8isz514giu,2026-03-22 02:22:49,Chinos,1,2647.47,476.54,0.0,3124.01,INR,Credit Card,United Kingdom,desktop,social,Fashion
+TXN-49M0VNH0,2l1jr2k03c4d,5lxo6qjiujv6,2026-03-18 16:30:20,Classic White Tee | Leather Jacket | Floral Dress,3,7719.5,1389.51,0.0,9109.01,INR,Netbanking,India,mobile,direct,Fashion
+TXN-FQZ3VBC0,kznr6r4dh2lc,gqymh33dharj,2026-03-03 17:32:01,Formal Shirt | Floral Dress,2,3565.28,641.75,0.0,4207.03,INR,UPI,Canada,mobile,organic_search,Fashion
+TXN-JB15G9P9,tccw36eunf3l,ato9bp12uj3a,2026-03-01 15:03:47,Chinos | Leather Jacket | Slim Fit Jeans | Chinos,4,22593.7,4066.87,0.0,26660.57,INR,UPI,India,mobile,organic_search,Fashion
+TXN-FIT1JWHE,5lhjpb2t0ugw,rnh2ph1djvvh,2026-03-28 02:16:45,Classic White Tee | Floral Dress | Formal Shirt | Chinos,4,11378.98,2048.22,0.0,13427.2,INR,Debit Card,India,mobile,organic_search,Fashion
+TXN-DLD9RR4K,xkn0bid2hje5,m86r4yl1w9jp,2026-03-29 23:14:41,Classic White Tee | Leather Jacket | Chinos,3,12217.38,2199.13,0.0,14416.51,INR,Debit Card,Germany,desktop,referral,Fashion
+TXN-2XNKE8PG,hh4wv0kzzpsv,n74f9yecazrp,2026-03-12 02:58:01,Chinos | Formal Shirt | Classic White Tee | Chinos,4,8243.15,1483.77,0.0,9726.92,INR,UPI,United Kingdom,mobile,organic_search,Fashion
+TXN-43AAHKCU,9epstj5gz3mv,y620n8tteavt,2026-03-18 05:37:34,Chinos | Floral Dress | Floral Dress | Formal Shirt,4,7116.48,1280.97,0.0,8397.45,INR,Credit Card,United States,mobile,paid_search,Fashion
+TXN-70AZ77SX,zffawpcyk2t8,lvzfaa2i477p,2026-03-01 06:24:16,Sneakers | Floral Dress,2,7534.42,1356.2,0.0,8890.62,INR,UPI,UAE,desktop,direct,Fashion
+TXN-2C9QP6FO,fqlvckr0cakb,sgpynyj0ufo2,2026-03-26 19:25:25,Maxi Skirt | Floral Dress | Floral Dress | Slim Fit Jeans,4,13195.38,2375.17,0.0,15570.55,INR,Netbanking,India,desktop,organic_search,Fashion
+TXN-XXN039O8,zkwhzml7s7li,adusqb00g9e0,2026-03-01 01:07:27,Sneakers | Sneakers | Classic White Tee | Floral Dress,4,20001.04,3600.19,0.0,23601.23,INR,Wallet,Germany,mobile,organic_search,Fashion
+TXN-Y283DW7V,6vfynuaum0su,bc2swsozctwj,2026-03-13 02:06:47,Leather Jacket | Slim Fit Jeans | Leather Jacket,3,11736.87,2112.64,0.0,13849.51,INR,UPI,India,desktop,referral,Fashion
+TXN-9U7H2S4P,jj2p1v6yhhev,7otkude358tr,2026-03-06 12:53:05,Maxi Skirt | Sneakers | Slim Fit Jeans,3,10492.66,1888.68,0.0,12381.34,INR,UPI,United States,mobile,organic_search,Fashion
+TXN-641R4FQH,3d23tugyxge1,cmzx8j5ms20t,2026-03-27 12:52:54,Slim Fit Jeans | Leather Jacket | Maxi Skirt,3,9046.56,1628.38,0.0,10674.94,INR,Debit Card,India,desktop,paid_search,Fashion
+TXN-2HNBPV8H,hqvquqt3flob,puxqphr62gds,2026-03-12 23:26:01,Chinos | Classic White Tee | Chinos | Slim Fit Jeans,4,6646.24,1196.32,0.0,7842.56,INR,Credit Card,Germany,mobile,direct,Fashion
+TXN-LF8HKM0H,5cjqxfcwkvz7,29max6ebqgbp,2026-03-24 10:34:55,Maxi Skirt | Chinos | Sneakers | Leather Jacket,4,17340.61,3121.31,0.0,20461.92,INR,UPI,Germany,mobile,direct,Fashion
+TXN-3W3UY52M,4nbid90jfsok,5nms6xvqpu3e,2026-03-21 23:47:41,Sneakers | Sneakers | Classic White Tee,3,8608.2,1549.48,0.0,10157.68,INR,Credit Card,Canada,desktop,affiliate,Fashion
+TXN-X84OFSRL,ftkws4anf28p,sp3v5vs0jzwl,2026-03-28 14:01:59,Floral Dress | Formal Shirt | Chinos,3,11730.87,2111.56,0.0,13842.43,INR,Wallet,United States,mobile,direct,Fashion
+TXN-MAZC0CA5,6d8uvl1jfoew,tt7f1up4phfa,2026-03-19 13:05:02,Maxi Skirt | Chinos,2,2779.11,500.24,0.0,3279.35,INR,Debit Card,Singapore,tablet,organic_search,Fashion
+TXN-UT6VB6AP,i3vywhuj4j24,axeqbnhl1n13,2026-03-19 00:05:06,Leather Jacket | Leather Jacket,2,9496.11,1709.3,0.0,11205.41,INR,Netbanking,United States,desktop,social,Fashion
+TXN-JEOBRHFR,p295v9tev4xc,k26gfxamhv1f,2026-03-29 06:26:55,Leather Jacket,1,5365.16,965.73,0.0,6330.89,INR,UPI,Germany,mobile,direct,Fashion
+TXN-MGZYHT45,u3n5euo4n4sp,o5urtxuyucec,2026-03-23 13:22:57,Floral Dress | Chinos,2,7762.47,1397.24,0.0,9159.71,INR,UPI,United States,mobile,referral,Fashion
+TXN-G0VPYFIJ,yha6a6frt4p3,5ylra9pay1t5,2026-03-15 00:23:18,Chinos | Slim Fit Jeans | Formal Shirt,3,7085.89,1275.46,0.0,8361.35,INR,Credit Card,Australia,mobile,direct,Fashion
+TXN-1VH8WAOA,1hyhab8ofcwg,5c21o6ww8eir,2026-03-20 12:13:15,Formal Shirt | Formal Shirt | Floral Dress,3,4132.7,743.89,0.0,4876.59,INR,Debit Card,Germany,desktop,paid_search,Fashion
+TXN-UVAX6CGF,h7xz6cckb6jc,f3s9m8yi038z,2026-03-29 14:22:53,Sneakers | Slim Fit Jeans | Classic White Tee | Classic White Tee,4,11568.46,2082.32,0.0,13650.78,INR,Credit Card,United States,tablet,email,Fashion
+TXN-ATOOEC3E,254tj0za1di7,17kf6jzqf2rk,2026-03-26 04:34:26,Leather Jacket | Sneakers | Sneakers | Floral Dress,4,17919.71,3225.55,0.0,21145.26,INR,Credit Card,United Kingdom,mobile,social,Fashion
+TXN-D50YYOA2,bzns5dicaaey,er90mwb4ll3k,2026-03-22 17:44:51,Slim Fit Jeans,1,2630.18,473.43,0.0,3103.61,INR,Debit Card,Singapore,desktop,social,Fashion
+TXN-9UJ1NZLW,bc0q2jutg2d5,h541oo5vyfrr,2026-03-04 06:11:33,Floral Dress,1,8004.3,1440.77,0.0,9445.07,INR,Debit Card,Germany,tablet,paid_search,Fashion
+TXN-YVF0Y0YL,ex84jjz4dwjp,ttruti7zfzto,2026-03-04 19:42:02,Chinos,1,4227.21,760.9,0.0,4988.11,INR,Debit Card,India,desktop,referral,Fashion
+TXN-P9D2VAG6,1nkogalh19vf,qcedniqb7r77,2026-03-13 00:26:35,Slim Fit Jeans | Formal Shirt,2,10492.46,1888.64,0.0,12381.1,INR,UPI,India,desktop,paid_search,Fashion
+TXN-Q8M4853F,tnkf1nmg3358,quo2xqz21xg7,2026-03-14 00:45:11,Sneakers | Sneakers,2,10252.58,1845.46,0.0,12098.04,INR,UPI,United States,mobile,email,Fashion
+TXN-WMAYD0JO,q03zav1y39m3,dkejp5k7917x,2026-03-04 16:48:46,Formal Shirt | Floral Dress | Chinos,3,10920.65,1965.72,0.0,12886.37,INR,Credit Card,Singapore,mobile,direct,Fashion
+TXN-9FVJTMW5,09c5xprwvoj8,ruzu5e3vmk0p,2026-03-18 07:01:13,Leather Jacket | Slim Fit Jeans | Floral Dress,3,10555.72,1900.03,0.0,12455.75,INR,Credit Card,Singapore,tablet,organic_search,Fashion
+TXN-TN5XEFBJ,10hdnf308xs8,s7xsv18f6fts,2026-03-18 10:12:23,Maxi Skirt | Slim Fit Jeans,2,5618.4,1011.31,0.0,6629.71,INR,UPI,India,mobile,affiliate,Fashion
+TXN-H77L1FZF,nvs5p6ohk87s,srkpvi2c7rwe,2026-03-05 15:01:10,Maxi Skirt | Maxi Skirt | Classic White Tee,3,10160.36,1828.86,0.0,11989.22,INR,Netbanking,India,desktop,direct,Fashion
+TXN-740YGCKV,frlbp5fum605,iflnwrov6zj0,2026-03-29 15:10:50,Chinos | Formal Shirt | Sneakers | Maxi Skirt,4,11259.0,2026.62,0.0,13285.62,INR,UPI,UAE,mobile,organic_search,Fashion
+TXN-HUFUPC5G,se3viyfyl8il,afyh1fkj4yk1,2026-03-08 19:32:01,Slim Fit Jeans | Floral Dress | Classic White Tee,3,7528.36,1355.1,0.0,8883.46,INR,Credit Card,Canada,desktop,affiliate,Fashion
+TXN-EJXZH32K,2spmtkbs3g1a,6mxswy0szkbn,2026-03-26 01:10:01,Classic White Tee | Floral Dress,2,7783.53,1401.04,0.0,9184.57,INR,Wallet,United States,mobile,organic_search,Fashion
+TXN-SZQ1WMRE,je41an90sjny,nngh8riec4d1,2026-03-16 14:58:06,Slim Fit Jeans | Floral Dress,2,9672.18,1740.99,0.0,11413.17,INR,Credit Card,India,tablet,organic_search,Fashion
+TXN-LX3NP6HK,8knchzo31w9n,0xcs16ahanmv,2026-03-26 00:42:05,Slim Fit Jeans,1,2270.86,408.75,0.0,2679.61,INR,Credit Card,United Kingdom,desktop,paid_search,Fashion
+TXN-2OATZ3D3,ni3umf0orzmy,5iz31yrujoqw,2026-03-08 13:51:20,Maxi Skirt,1,6675.03,1201.51,0.0,7876.54,INR,UPI,United States,desktop,email,Fashion
+TXN-LQRKKH40,oroux4i2qew2,9f7wo948wegt,2026-03-11 07:54:33,Maxi Skirt | Sneakers | Classic White Tee,3,4684.02,843.12,0.0,5527.14,INR,Credit Card,United Kingdom,mobile,paid_search,Fashion
+TXN-JRP2RWWW,iuq4y5e7tnew,tcunbdzcf5ak,2026-03-18 23:39:19,Leather Jacket | Maxi Skirt | Chinos,3,12264.69,2207.64,0.0,14472.33,INR,UPI,India,desktop,paid_search,Fashion
+TXN-H5P55KZV,dns3asasouq8,4k3awlar0wh0,2026-03-17 16:20:10,Leather Jacket,1,2654.16,477.75,0.0,3131.91,INR,Wallet,United Kingdom,desktop,paid_search,Fashion
+TXN-36CQRC2S,mnivsidlhpjt,r16wu19lf2oj,2026-03-12 12:18:01,Maxi Skirt | Floral Dress,2,5878.34,1058.1,0.0,6936.44,INR,UPI,United States,desktop,referral,Fashion
+TXN-2GX5NZ9Z,wpnjoptn4jnu,422ta83ru7my,2026-03-13 22:06:07,Slim Fit Jeans,1,3234.16,582.15,0.0,3816.31,INR,Netbanking,United States,desktop,social,Fashion
+TXN-QSD9PAXN,54ti37x47yiv,qcqaooxj93dr,2026-03-20 17:03:02,Chinos,1,3802.92,684.53,0.0,4487.45,INR,Credit Card,Germany,desktop,direct,Fashion
+TXN-GHAQ5NGT,h1efg58b2lip,s1spz0ciuwkw,2026-03-23 17:42:57,Slim Fit Jeans,1,2872.14,516.99,0.0,3389.13,INR,Credit Card,India,mobile,paid_search,Fashion
+TXN-M8K19ZAT,j9nypu4kt40w,zapuolxpouv7,2026-03-05 04:55:25,Formal Shirt,1,2526.42,454.76,0.0,2981.18,INR,Netbanking,India,mobile,organic_search,Fashion
+TXN-1GH6VZTO,7lbza6rh231w,ofvyg72vwmd5,2026-03-28 19:19:22,Classic White Tee | Maxi Skirt | Maxi Skirt | Formal Shirt,4,15133.39,2724.01,0.0,17857.4,INR,UPI,India,mobile,paid_search,Fashion
+TXN-8J3GCP5L,k2umeiqicd8w,ga41izxtnsrt,2026-03-04 16:22:23,Chinos,1,5126.04,922.69,0.0,6048.73,INR,Credit Card,India,mobile,organic_search,Fashion
+TXN-SG73Z7ZX,0uuaiw9ettrt,h55hewlgje2a,2026-03-25 18:20:21,Sneakers | Slim Fit Jeans | Maxi Skirt | Classic White Tee,4,8832.03,1589.77,0.0,10421.8,INR,Wallet,India,mobile,organic_search,Fashion
+TXN-PZK1ZJ8J,sn5uvth1l8wh,5f4c6vzbmp4j,2026-03-18 04:55:31,Classic White Tee,1,6336.93,1140.65,0.0,7477.58,INR,UPI,India,mobile,paid_search,Fashion
+TXN-5N5QET0C,f412o4lzirfr,pgyap9eib0ta,2026-03-26 14:36:49,Slim Fit Jeans,1,2452.02,441.36,0.0,2893.38,INR,UPI,Singapore,desktop,direct,Fashion
+TXN-DEE40SH0,favnw1magygs,bupl5roszhx1,2026-03-18 08:55:12,Sneakers | Sneakers | Classic White Tee,3,17361.93,3125.15,0.0,20487.08,INR,Credit Card,United States,desktop,organic_search,Fashion
+TXN-ERJGWD6Y,p9l26uzc5srp,i0dg95k0gh1i,2026-03-26 02:21:54,Maxi Skirt | Leather Jacket | Sneakers,3,12848.06,2312.65,0.0,15160.71,INR,Debit Card,United Kingdom,mobile,social,Fashion
+TXN-D0BPM65L,sexryr0tru47,gniib1b87t93,2026-03-11 22:01:35,Slim Fit Jeans | Slim Fit Jeans | Classic White Tee | Maxi Skirt,4,16073.62,2893.25,0.0,18966.87,INR,UPI,United Kingdom,desktop,social,Fashion
+TXN-Z6UOSS2Y,q7c4gtsbzlvu,pun5dgsiri5d,2026-03-12 21:59:37,Formal Shirt | Formal Shirt | Sneakers,3,13813.77,2486.48,0.0,16300.25,INR,UPI,United Kingdom,desktop,organic_search,Fashion
+TXN-TVCWWXNP,kveipeoo3alu,rnwjhs1f8g0y,2026-03-29 18:20:38,Chinos | Chinos | Classic White Tee | Sneakers,4,13060.32,2350.86,0.0,15411.18,INR,UPI,United States,mobile,organic_search,Fashion
+TXN-3STHR6SA,mu2no3lmnjnf,xny2x15xjxne,2026-03-17 08:43:01,Classic White Tee | Formal Shirt | Leather Jacket,3,14440.42,2599.28,0.0,17039.7,INR,UPI,India,mobile,direct,Fashion
+TXN-6QQGTPEN,eilnnab977ps,879jmq48b890,2026-03-25 23:57:26,Classic White Tee | Leather Jacket | Sneakers | Sneakers,4,15227.04,2740.87,0.0,17967.91,INR,Wallet,India,desktop,organic_search,Fashion
+TXN-U59G4S4A,jelnsmbfpg1c,elhrx5m8nzf6,2026-03-25 17:26:19,Leather Jacket | Classic White Tee,2,8340.73,1501.33,0.0,9842.06,INR,UPI,India,mobile,referral,Fashion
